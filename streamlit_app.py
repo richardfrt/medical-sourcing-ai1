@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 __import__('pysqlite3')
 import sys
 sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
@@ -18,8 +20,6 @@ Nota:
     El GUDID no incluye precios. Se simulan precios deterministas a partir del id del
     dispositivo para ilustrar el cálculo de ahorro. Puedes editarlos manualmente en la tabla.
 """
-
-from __future__ import annotations
 
 import hashlib
 import os
