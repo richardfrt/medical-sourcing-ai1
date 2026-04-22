@@ -1,3 +1,6 @@
+__import__('pysqlite3')
+import sys
+sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
 """
 Streamlit UI para búsqueda y alternativas equivalentes de dispositivos médicos GUDID.
 
